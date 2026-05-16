@@ -1,16 +1,96 @@
-# React + Vite
+# React Facts
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A simple React project built using Vite that displays fun facts about React.
 
-Currently, two official plugins are available:
+## About the Project
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+This project was created while learning the fundamentals of React and component-based UI development. It includes:
 
-## React Compiler
+- React components
+- JSX
+- Basic CSS styling
+- Props and layout structure
+- Vite development environment
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+The webpage displays a React-themed information page with a custom navigation bar and a list of interesting React facts.
 
-## Expanding the ESLint configuration
+---
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## Technologies Used
+
+- React
+- Vite
+- JavaScript
+- CSS
+
+---
+
+## Features
+
+- Fast development with Vite
+- Responsive dark-themed UI
+- Custom styled bullet points
+- Component-based structure
+
+---
+
+## Project Structure
+
+```bash
+src/
+│
+├── components/
+│   ├── Navbar.jsx
+│   └── Main.jsx
+│
+├── App.jsx
+├── App.css
+├── main.jsx
+└── index.css
+```
+
+---
+
+## Getting Started
+
+Clone the repository:
+
+```bash
+git clone https://github.com/VanshKharb/git-facts.git
+```
+
+Move into the project folder:
+
+```bash
+cd git-facts
+```
+
+Install dependencies:
+
+```bash
+npm install
+```
+
+Run the development server:
+
+```bash
+npm run dev
+```
+
+---
+
+## Learning Purpose
+
+This project was built as part of my React learning journey to understand:
+
+- Component creation
+- JSX syntax
+- Styling React applications
+- Organizing files and folders
+- Using Vite with React
+
+---
+
+## Author
+
+Vansh Kharb
